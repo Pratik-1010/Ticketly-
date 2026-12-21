@@ -1,0 +1,9 @@
+{
+  "name": "ticketly",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix client ci && npm --prefix server ci",
+    "start": "npm --prefix client run build && npm --prefix server start",
+    "test": "node --test server/test.js"
+  }
+}
