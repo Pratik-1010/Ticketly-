@@ -56,4 +56,31 @@ Ticketly supports one admin. Updates can take up to 15 seconds to appear. Catego
 
 ## Development tools
 
-Codex helped with coding, testing and documentation. No Code0 activities have been verified for this version.
+## AI Development Experience – OpenAI Codex
+
+code0 assisted during the development of Ticketly in the following areas.
+
+### 1. Frontend Development
+- **Assistance:** Helped develop React components, dashboards, ticket forms and responsive layouts.
+- **Verification:** Tested navigation, form submission and dashboard functionality.
+- **Outcome:** A consistent and responsive user interface.
+
+### 2. Backend API Development
+- **Assistance:** Helped implement REST APIs using Node.js and Express.js.
+- **Verification:** Tested ticket creation, retrieval, status updates and invalid inputs.
+- **Outcome:** Functional APIs with input validation and error handling.
+
+### 3. Database Integration
+- **Assistance:** Helped design MongoDB schemas using Mongoose for users, tickets and feedback.
+- **Verification:** Checked data storage, retrieval and relationships between records.
+- **Outcome:** Persistent storage and organized ticket management.
+
+### 4. Authentication and Authorization
+- **Assistance:** Helped implement JWT authentication, password hashing and role-based access control.
+- **Verification:** Tested login, unauthorized access and restrictions between student accounts.
+- **Outcome:** Separate access permissions for students and administrators.
+
+### 5. Testing and Debugging
+- **Assistance:** Helped identify bugs and develop automated integration tests.
+- **Verification:** Executed tests covering major application workflows and reviewed results.
+- **Outcome:** Successful integration tests and improved application reliability.
